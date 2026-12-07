@@ -3,10 +3,13 @@
 <img src="129600210_4N4qEaD9OKxk8AE.gif" width="300" height="300" alt="Description">
 
 c + h always !! 
+
+
 15
 
 
-PLS BE MYFRIEND
+<div align="center">
+<img src="tumblr_21b85a42f478decd72380a17dd2817a1_cd442acd_250-2.gif" width="200" height="200" alt="Description">
 
 
 
@@ -24,6 +27,8 @@ PLS BE MYFRIEND
 -𝐢 𝐦𝐚𝐤𝐞 𝐟𝐫𝐢𝐞𝐧𝐝𝐬 𝐰𝐢𝐭𝐡 𝐚𝐧𝐲𝐨𝐧𝐞! 𝐈 𝐰𝐨𝐮𝐥𝐝𝐧'𝐭 𝐦𝐢𝐧𝐝 𝐢𝐟 𝐲𝐨𝐮 𝐚𝐫𝐞 𝐩𝐫𝐨𝐛𝐥𝐞𝐦𝐚𝐭𝐢𝐜,𝐨𝐫 𝐰𝐡𝐚𝐭𝐞𝐯𝐞𝐫. 
 
 -𝐢𝐦 𝐚 *𝐦𝐢𝐧𝐨𝐫* 𝐭𝐡𝐨,𝐢 𝐝𝐨 𝐚𝐜𝐜𝐞𝐩𝐭 𝐚𝐥𝐥 𝐚𝐠𝐞𝐬 𝐭𝐨 𝐛𝐞 𝐢𝐧𝐭𝐞𝐫𝐚𝐜𝐭𝐢𝐧𝐠,𝐩𝐥𝐞𝐚𝐬𝐞 𝐝𝐨𝐧'𝐭 𝐛𝐞 𝐰𝐞𝐢𝐫𝐝.
+
+-YES! I am tcc. please,if i make you uncomfortable,block me. I do not wish to make anyone uncomfortable.
 
 
 
