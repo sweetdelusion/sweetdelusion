@@ -21,7 +21,7 @@ c + h always !!
 <summary>𝙗𝙚𝙛𝙤𝙧𝙚 𝙞𝙣𝙩𝙚𝙧𝙖𝙘𝙩𝙞𝙣𝙜 ..</summary>
 
 
--YES! I am tcc. please,if i make you uncomfortable,block/hide me. I do not wish to make anyone uncomfortable! do not harass me :(. thank you! ♡ 
+-YES! I am tcc. please,if i make you uncomfortable,block/hide me. I do not wish to make anyone uncomfortable! do not harass me :(. I know what I'm doing is wrong,but i can't really seem to get out of it.
 
 -𝐀𝐜𝐭𝐮𝐚𝐥𝐥𝐲, 𝐢 𝐚𝐦 𝐚 𝐫𝐞𝐚𝐥𝐥𝐲 𝐞𝐧𝐞𝐫𝐠𝐞𝐭𝐢𝐜 𝐚𝐧𝐝 𝐤𝐢𝐧𝐝 𝐩𝐞𝐫𝐬𝐨𝐧 𝐈'𝐝 𝐬𝐚𝐲 ^^ 𝐈 𝐫𝐞𝐜𝐨𝐦𝐦𝐞𝐧𝐝 𝐲𝐨𝐮 𝐜𝐨𝐦𝐞 𝐬𝐢𝐭 𝐰𝐢𝐭𝐡 𝐦𝐞 𝐨𝐫 𝐭𝐚𝐥𝐤 𝐭𝐨 𝐦𝐞 ♡ 𝐢 𝐝𝐨𝐧'𝐭 𝐛𝐢𝐭𝐞 𝐚𝐭 𝐚𝐥𝐥. 𝐈𝐧 𝐟𝐚𝐜𝐭, 𝐈'𝐝 𝐫𝐞𝐚𝐥𝐥𝐲 𝐚𝐩𝐩𝐫𝐞𝐜𝐢𝐚𝐭𝐞 𝐢𝐭 𝐢𝐟 𝐲𝐨𝐮 𝐬𝐚𝐭 𝐰𝐢𝐭𝐡 𝐦𝐞. 𝐈'𝐦 𝐦𝐨𝐬𝐭𝐥𝐲 𝐀𝐅𝐊 𝐚𝐧𝐝 **𝐚𝐥𝐨𝐧𝐞** 𝐬𝐨..
 
