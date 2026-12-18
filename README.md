@@ -9,7 +9,7 @@
 <img src="49096075-6391-40d2-aa12-090300039492.gif" width="50" height="50" alt="Description">
 
 
-◞  ㅤ  ꜝꜞ 𝐜 + 𝐡 , 𝐕𝐨𝐱 𝐬𝐡𝐚𝐫𝐢𝐧𝐠 𝐲𝐮𝐦𝐞 !  ㅤ˳  𓏲  ˑ                 
+◞  ㅤ  ꜝꜞ 𝐜 + 𝐡 , 𝐕𝐨𝐱 𝐬𝐡𝐚𝐫𝐢𝐧𝐠 𝐲𝐮𝐦𝐞 !  ㅤ˳  𓏲  ˑ                 taken ..
 
 
 <img src="46139caf-0491-4b9d-b0e8-f07b77063f15.gif" width="40" height="40" alt="Description">
