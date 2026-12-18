@@ -20,3 +20,10 @@
 
 ︵︵︵ ๑ ♡ ๑ ︵︵︵
 
+<div align="center">
+<img src="4e477060-95fc-4106-8b6f-12df2136a0ce.gif" width="100" height="100" alt="Description">
+
+
+" 𝐭𝐫𝐮𝐬𝐭 𝐮𝐬 , 𝐰𝐢𝐭𝐡 𝐲𝐨𝐮𝐫 𝐠𝐢𝐭𝐡𝐮𝐛 !  "
+
+
