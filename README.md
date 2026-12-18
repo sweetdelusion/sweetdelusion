@@ -6,7 +6,7 @@
 c + h always !! ,, 15
 
 <div align="center">
-<img src="49096075-6391-40d2-aa12-090300039492.gif" width="300" height="300" alt="Description">
+<img src="49096075-6391-40d2-aa12-090300039492.gif" width="100" height="100" alt="Description">
 
 
 I love my boyfriend andre so much 
